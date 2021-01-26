@@ -14,7 +14,7 @@ V4:
 
 Loggbok
 -----------------
-V1:
+V1: Har fixat GUI och funderat på hur jag ska göra med strukturen. 
 
 
 V2:
