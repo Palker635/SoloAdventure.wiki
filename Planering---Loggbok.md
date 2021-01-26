@@ -1,7 +1,7 @@
 Planering:
 -----------------
 V1:
-
+Försöka förstå vad som händer
 
 V2:
 
