@@ -4,7 +4,7 @@ V1:
 Försöka förstå vad som händer
 
 V2:
-
+Börja dela upp databasexemplet till OOP struktur och försöka få spelet att fungera.
 
 V3:
 
@@ -16,9 +16,8 @@ Loggbok
 -----------------
 V1: Har fixat GUI och funderat på hur jag ska göra med strukturen. 
 
-
 V2:
-
+Jag har börjat förstå vad som händer och ska börja dela upp databasexemplet, samt försöka förstå hur databasen fungerar. 
 
 V3:
 
