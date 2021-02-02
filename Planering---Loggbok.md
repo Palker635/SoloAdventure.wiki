@@ -18,6 +18,7 @@ V1: Har fixat GUI och funderat på hur jag ska göra med strukturen.
 
 V2:
 Jag har börjat förstå vad som händer och ska börja dela upp databasexemplet, samt försöka förstå hur databasen fungerar. 
+Lektion 2: Jag fick 17 miljarder problem, men mitt soloadventure fungerar nu. 
 
 V3:
 
