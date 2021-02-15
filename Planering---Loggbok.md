@@ -4,10 +4,10 @@ V1:
 Försöka förstå vad som händer
 
 V2:
-Börja dela upp databasexemplet till OOP struktur och försöka få spelet att fungera.
+Få databasen att fungera och börja dela upp koden till OOP struktur. 
 
 V3:
-
+Dela upp databasexemplet till OOP struktur och försöka få spelet att fungera.
 
 V4:
 
@@ -21,6 +21,6 @@ Jag har börjat förstå vad som händer och ska börja dela upp databasexemplet
 Lektion 2: Jag fick 17 miljarder problem, men mitt soloadventure fungerar nu. 
 
 V3:
-
+Jag fick några mindre problem, men jag har nu börjat dela upp koden till en OOP struktur. 
 
 V4:
