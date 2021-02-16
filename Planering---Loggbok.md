@@ -22,5 +22,6 @@ Lektion 2: Jag fick 17 miljarder problem, men mitt soloadventure fungerar nu.
 
 V3:
 Jag fick några mindre problem, men jag har nu börjat dela upp koden till en OOP struktur. 
+Jag har fixat errors och lagt till buttons, acionlisteners och även fixat så att dom fungerar. 
 
 V4:
