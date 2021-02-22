@@ -9,7 +9,7 @@ Få databasen att fungera och börja dela upp koden till OOP struktur.
 V3:
 Dela upp databasexemplet till OOP struktur och försöka få spelet att fungera.
 
-V4:
+V4: Fixa action listeners till knapparna för att spelet ska gå att spela. 
 
 
 Loggbok
@@ -24,4 +24,5 @@ V3:
 Jag fick några mindre problem, men jag har nu börjat dela upp koden till en OOP struktur. 
 Jag har fixat errors och lagt till buttons, acionlisteners och även fixat så att dom fungerar. 
 
-V4:
+V4: 
+Jag har lagt till action listeners och nästa lektion ska jag fixa så att texten i bodyn uppdateras vid knapptryck istället för att bara variablerna ändras (targetid och currentroom).
