@@ -39,3 +39,6 @@ Negativa erfarenheter:
 Positiva erfarenheter:
 
 
+Sammanfattning:
+
+
