@@ -29,6 +29,13 @@ Jag har lagt till action listeners och nästa lektion ska jag fixa så att texte
 
 Post Mortem
 -----------------
+Syftet med arbetet var att skriva ett program(typ frontend) till soloäventyret som dom andra gjorde på webbutvecklingen. 
 
+Jag har en struktur med OOP och MVC tänk.
+
+Negativa erfarenheter:
+
+
+Positiva erfarenheter:
 
 
