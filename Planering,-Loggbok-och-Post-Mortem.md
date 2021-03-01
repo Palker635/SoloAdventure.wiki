@@ -26,3 +26,9 @@ Jag har fixat errors och lagt till buttons, acionlisteners och även fixat så a
 
 V4: 
 Jag har lagt till action listeners och nästa lektion ska jag fixa så att texten i bodyn uppdateras vid knapptryck istället för att bara variablerna ändras (targetid och currentroom).
+
+Post Mortem
+-----------------
+
+
+
