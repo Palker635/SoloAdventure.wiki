@@ -34,10 +34,10 @@ Syftet med arbetet var att skriva ett program(typ frontend) till soloäventyret 
 Jag har en struktur med OOP och MVC tänk.
 
 Negativa erfarenheter:
-
+Eftersom att jag inte har webbutveckling 2 så var det extremt svårt att förstå vad jag skulle göra eftersom att jag typ aldrig hade arbetat databaser förut. 
 
 Positiva erfarenheter:
-
+I slutet av projektet "klickade" det till lite och jag började förstå 
 
 Sammanfattning:
 
